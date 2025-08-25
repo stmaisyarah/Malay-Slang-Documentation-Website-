@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumbang Slanga</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>i-Slanga</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Laman Utama</a></li>
+                    <li><a href="popular.html">Slanga Popular</a></li>
+                    <li><a href="list.html">Senarai Kata Slanga</a></li>
+                    <li><a href="contribute.html">Daftar Slanga</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="contribute" class="contribute-slanga">
+        <div class="container">
+            <h3>Daftar Slanga</h3>
+            <form class="contribute-form" action="submit_slang.php" method="POST">
+                <label for="slang">Nama Slanga:</label>
+                <input type="text" id="slang" name="word" required>
+
+                <label for="meaning">Makna:</label>
+                <textarea id="meaning" name="meaning" required></textarea>
+
+                <label for="example">Contoh Ayat:</label>
+                <textarea id="example" name="example" required></textarea>
+
+                <button type="submit">Hantar Slanga</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 i-Slanga.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
